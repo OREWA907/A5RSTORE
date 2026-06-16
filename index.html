@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A5R STORE</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    border-bottom:2px solid #ffd700;
+}
+
+header h1{
+    color:#ffd700;
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:#111;
+    width:280px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,215,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#ffd700;
+    margin-bottom:10px;
+}
+
+.price{
+    color:#00ff88;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#1ebe5d;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#111;
+    margin-top:30px;
+}
+
+footer h3{
+    color:#ffd700;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🍽️ A5R STORE</h1>
+    <p>Crepes • Kebab • Sosis Bakar</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🌮 Crepes</h2>
+        <div class="price">Rp10.000</div>
+        <a class="btn"
+        href="https://wa.me/6283896941402?text=Halo%20A5R%20STORE,%20saya%20ingin%20pesan%201%20Crepes"
+        target="_blank">
+        Pesan via WA
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>🌯 Kebab</h2>
+        <div class="price">Rp10.000</div>
+        <a class="btn"
+        href="https://wa.me/6283896941402?text=Halo%20A5R%20STORE,%20saya%20ingin%20pesan%201%20Kebab"
+        target="_blank">
+        Pesan via WA
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>🌭 Sosis Bakar</h2>
+        <div class="price">Rp10.000</div>
+        <a class="btn"
+        href="https://wa.me/6283896941402?text=Halo%20A5R%20STORE,%20saya%20ingin%20pesan%201%20Sosis%20Bakar"
+        target="_blank">
+        Pesan via WA
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    <h3>📞 Hubungi Kami</h3>
+    <p>WhatsApp: 6283896941402</p>
+</footer>
+
+</body>
+</html>
